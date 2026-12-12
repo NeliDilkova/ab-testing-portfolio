@@ -1,0 +1,18 @@
+# Rohdaten: zu groß und lizenzpflichtig -> nicht ins Repo, sondern per Skript laden
+data/*
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Betriebssystem/Editor
+.DS_Store
+.vscode/
+.idea/
